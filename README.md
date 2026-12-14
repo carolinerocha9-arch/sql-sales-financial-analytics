@@ -16,6 +16,29 @@ This portfolio project demonstrates how SQL can support financial performance mo
 - How much of the receivables balance is overdue?
 - Do payment installments reconcile with invoiced order values?
 
+## Key Analytical Results
+
+The SQL queries were executed against the synthetic dataset using SQLite.
+
+| KPI | Result |
+|---|---:|
+| Total Gross Revenue | BRL 139,503.00 |
+| Completed Orders | 300 |
+| Average Order Value | BRL 465.01 |
+| Active Customers (90 Days) | 49 |
+| Overdue Installment Amount | BRL 27,795.00 |
+| Overdue Rate of Due Installments | 21.63% |
+| Payment Reconciliation Mismatches | 0 |
+
+### Key Observations
+
+- All 300 sample orders have a Completed status.
+- The dataset supports monthly revenue and gross margin analysis.
+- The overdue rate is calculated using installments due by December 1, 2026.
+- The reconciliation query identified no discrepancies among orders with matching payment records.
+
+*All results are based on synthetic data and are intended for portfolio demonstration only.*
+
 ## Dataset
 | Table | Description |
 |---|---|
