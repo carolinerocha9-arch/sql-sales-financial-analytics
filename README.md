@@ -4,6 +4,23 @@
 
 A reproducible SQL analytics project using **100% synthetic data** from a fictional Brazilian distributor. It demonstrates relational data modeling, revenue analysis, sales target tracking, gross margin analysis, accounts receivable monitoring, and payment reconciliation. No real client information is included.
 
+## 📊 Interactive Financial Dashboard
+
+Explore the interactive dashboard developed to visualize key financial and commercial performance indicators using synthetic business data.
+
+**[View Live Financial Dashboard](https://carolinerocha9-arch.github.io/sql-sales-financial-analytics/dashboard/)**
+
+### Dashboard Features
+- Monthly Revenue Analysis
+- Gross Profit & Margin
+- Sales Performance by Representative
+- Sales Target Attainment
+- Accounts Receivable & Overdue Payments
+- Geographic Sales Distribution
+- Financial KPIs and Business Insights
+
+**Technologies:** SQL, SQLite, HTML, CSS, JavaScript, Data Visualization.
+
 **Turning sales and financial data into actionable business insights through SQL.**
 
 This portfolio project demonstrates how SQL can support financial performance monitoring, commercial decision-making, revenue analysis, and operational efficiency in a simulated distribution business.
