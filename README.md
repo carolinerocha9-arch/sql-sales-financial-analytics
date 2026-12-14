@@ -4,6 +4,10 @@
 
 A reproducible SQL analytics project using **100% synthetic data** from a fictional Brazilian distributor. It demonstrates relational data modeling, revenue analysis, sales target tracking, gross margin analysis, accounts receivable monitoring, and payment reconciliation. No real client information is included.
 
+Turning sales and financial data into actionable business insights through SQL.
+
+This portfolio project demonstrates how SQL can support financial performance monitoring, commercial decision-making, revenue analysis, and operational efficiency in a simulated distribution business.
+
 ## Business questions
 - How does revenue evolve month by month?
 - Which sales representatives and customers contribute most to sales?
@@ -35,7 +39,9 @@ A reproducible SQL analytics project using **100% synthetic data** from a fictio
 From the repository root, using `sqlite3` version supporting `.import --skip`:
 ```bash
 sqlite3 sales_analytics.db ".read sql/01_schema.sql"
+
 sqlite3 sales_analytics.db ".read sql/03_load_data.sql"
+
 sqlite3 -header -column sales_analytics.db ".read sql/02_analysis_queries.sql"
 ```
 
